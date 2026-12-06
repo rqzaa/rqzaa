@@ -33,6 +33,7 @@
 
 - 👋 Hi, I'm **@rqzaa** (Riqza Muhammad Alfanahal)
 - 👀 I'm interested in **jaringan komputer (MikroTik), game server development, dan web development**
+- 🔭 I'm currently building **GansPanel, 9Router, SF RzGans, dan Tunnel Relay** (Node.js + Cloudflare Tunnel)
 - 🌱 I'm currently learning **Linux server/VPS, security, dan web modern**
 - 💞️ I'm looking to collaborate on **project web, tools/automation, dan game server**
 - 📫 How to reach me: **[riqza.my.id](https://riqza.my.id)** atau sosial media di bawah
@@ -50,6 +51,7 @@ Siswa jurusan **Teknik Jaringan Komputer dan Telekomunikasi (TJKT)** di **SMK Gl
   platform: TJKT · SMK Global Persada
   uptime: 4y+  (game server dev since 2021)
   cpu: C++ · Node.js · JavaScript · Python
+  services: GansPanel · 9Router · SF RzGans · Tunnel Relay
   certificate: MTCNA 96/100  (IDN Networking)
   location: Indonesia 🇮🇩
 ```
@@ -60,7 +62,7 @@ Siswa jurusan **Teknik Jaringan Komputer dan Telekomunikasi (TJKT)** di **SMK Gl
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,nodejs,js,ts,python,html,css,sqlite,mysql,linux,debian,ubuntu,git,github,discord,vscode&perline=8&theme=dark" alt="stack" />
+<img src="https://skillicons.dev/icons?i=cpp,nodejs,js,ts,python,html,css,sqlite,mysql,linux,debian,ubuntu,cloudflare,git,github,discord,vscode&perline=9&theme=dark" alt="stack" />
 
 </div>
 
@@ -74,6 +76,7 @@ Siswa jurusan **Teknik Jaringan Komputer dan Telekomunikasi (TJKT)** di **SMK Gl
 <img src="https://img.shields.io/badge/VLAN-Routing_%7C_Bridging-2f81f7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Firewall-NAT_%7C_Queue-e5534b?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Winbox-Hotspot_%7C_DHCP-293239?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cloudflare-Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
 
 </details>
 
@@ -85,6 +88,8 @@ Siswa jurusan **Teknik Jaringan Komputer dan Telekomunikasi (TJKT)** di **SMK Gl
 <img src="https://img.shields.io/badge/Node.js-Express_%7C_Discord.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/Python-Automation-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Telegram-Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+<img src="https://img.shields.io/badge/WebSocket-Relay-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 
@@ -111,12 +116,14 @@ flowchart LR
     B --> C["🔀 VLAN<br/>Switch"]
     C --> D["🖥️ Linux VPS<br/>Debian · UFW · SSH"]
     D --> E["🎮 Game Server<br/>C++ · ENet"]
-    D --> F["🌐 Web & API<br/>Node.js · JS"]
+    D --> T["☁️ Cloudflare Tunnel<br/>WS-to-TCP Relay"]
+    T --> F["🌐 Web & API<br/>Node.js · Telegram Bot"]
     E --> G[("SQLite / MySQL")]
     F --> G
     style A fill:#0d1117,color:#DB88B0,stroke:#DB88B0
     style B fill:#2f81f7,color:#fff
     style D fill:#3fb950,color:#000
+    style T fill:#F38020,color:#000
     style G fill:#DB88B0,color:#000
 ```
 
@@ -157,7 +164,43 @@ Web game gacha interaktif dengan mekanik gacha yang seru.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ [GansPanel](https://panelfree.rzgans.xyz)
+Panel hosting bot: deploy & kelola server bot dari browser, lengkap dengan notifikasi Telegram dan autopost promo.
+<br><sub><code>Node.js</code> <code>Cloudflare Tunnel</code> <code>Telegram</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔀 [9Router](https://api.riqz.my.id)
+API gateway OpenAI-compatible: 34 model round-robin buat coding tools, plus plugin Roblox Studio.
+<br><sub><code>AI</code> <code>REST API</code> <code>Node.js</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 [SF RzGans](https://sf.rzgans.xyz)
+Katalog paket Smartfren + bot Telegram: paket tersembunyi, cek & tukar SmartPoin, beli paket langsung dari chat.
+<br><sub><code>Node.js</code> <code>Telegram Bot</code> <code>API</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔌 [Tunnel Relay](https://github.com/rqzaa/rzgans-tunnel-relay)
+WebSocket-to-TCP relay yang menjaga 6 situs tetap online saat egress VPS memblokir Cloudflare Tunnel.
+<br><sub><code>Node.js</code> <code>WebSocket</code> <code>Infra</code></sub>
+
+</td>
+</tr>
 </table>
+
+<div align="center">
+  <sub>Daftar lengkap & live preview semua project ada di <a href="https://riqza.my.id">riqza.my.id</a></sub>
+</div>
 
 <br>
 
@@ -202,7 +245,7 @@ Web game gacha interaktif dengan mekanik gacha yang seru.
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=rqzaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=DB88B0&icon_color=DB88B0&include_all_commits=true" alt="stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rqzaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=DB88B0" alt="top langs" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rqzaa&theme=tokyonight&hide_border=true&background=0d1117&ring=DB88B0&fire=DB88B0&currStreakLabel=DB88B0" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=rqzaa&theme=tokyonight&hide_border=true&background=0d1117&ring=DB88B0&fire=DB88B0&currStreakLabel=DB88B0" alt="streak" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=rqzaa&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=DB88B0&line=DB88B0&point=ffffff" alt="activity graph" width="95%" />
 
