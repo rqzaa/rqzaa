@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DB88B0,50:7a4a8c,100:0d1117&height=240&section=header&text=Riqza%20Muhammad%20Alfanahal&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Network%20Engineer%20%E2%80%A2%20Game%20Server%20Developer%20%E2%80%A2%20Web%20Developer&descSize=17&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DB88B0,50:7a4a8c,100:0d1117&height=240&section=header&text=Riqza%20Muhammad%20Alfanahal&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Network%20Engineer%20%E2%80%A2%20Game%20Server%20Developer%20%E2%80%A2%20Web%20Developer&descSize=17&descAlignY=58" width="100%" alt="Riqza Muhammad Alfanahal" />
 
 <a href="https://riqza.my.id">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=DB88B0&center=true&vCenter=true&width=700&height=45&lines=Hi%2C+I'm+Riqza+%F0%9F%91%8B;MTCNA+Certified+%E2%80%94+Score+96%2F100+%F0%9F%8F%86;4%2B+Years+Game+Server+Dev+(C%2B%2B+%26+Node.js);Siswa+TJKT+%E2%80%A2+SMK+Global+Persada;From+network+foundation+to+application+layer" alt="Typing SVG" />
@@ -36,7 +36,8 @@
 - 🔭 I'm currently building **GansPanel, 9Router, SF RzGans, dan Tunnel Relay** (Node.js + Cloudflare Tunnel)
 - 🌱 I'm currently learning **Linux server/VPS, security, dan web modern**
 - 💞️ I'm looking to collaborate on **project web, tools/automation, dan game server**
-- 📫 How to reach me: **[riqza.my.id](https://riqza.my.id)** atau sosial media di bawah
+- 🌐 Portfolio: **[Portfolio Riqza](https://riqza.my.id/)**
+- 📫 How to reach me: **[riqza.my.id](https://riqza.my.id/)** atau sosial media di bawah
 - 😄 Pronouns: **he/him**
 - ⚡ Fun fact: **Ngoding game server sejak 2021, lalu lulus MTCNA dengan skor 96!**
 
@@ -44,7 +45,7 @@
 </tr>
 </table>
 
-Siswa jurusan **Teknik Jaringan Komputer dan Telekomunikasi (TJKT)** di **SMK Global Persada**. Lewat program **IDN Networking**, saya meraih sertifikasi **MTCNA (MikroTik Certified Network Associate)**. Kombinasi networking dan software development membuat saya memahami sistem dari fondasi jaringan sampai level aplikasi.
+Saya **Riqza Muhammad Alfanahal**, siswa jurusan **Teknik Jaringan Komputer dan Telekomunikasi (TJKT)** di **SMK Global Persada**. Lewat program **IDN Networking**, saya meraih sertifikasi **MTCNA (MikroTik Certified Network Associate)**. Kombinasi networking dan software development membuat saya memahami sistem dari fondasi jaringan sampai level aplikasi.
 
 ```routeros
 [riqza@MikroTik] > /system resource print
